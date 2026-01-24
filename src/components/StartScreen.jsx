@@ -1,4 +1,7 @@
-function StartScreen({ numQuestions, dispatch, level }) {
+import { useQuiz } from "../context/QuizContext";
+
+function StartScreen() {
+  const { numQuestions, dispatch, level } = useQuiz();
   return (
     <div className="start">
       <h2>Welcome to the Quiz!</h2>
